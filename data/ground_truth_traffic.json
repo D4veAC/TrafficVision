@@ -1,0 +1,52 @@
+{
+  "road_calibration_quad": [
+    [
+      340,
+      200
+    ],
+    [
+      460,
+      200
+    ],
+    [
+      640,
+      460
+    ],
+    [
+      160,
+      460
+    ]
+  ],
+  "world_dimensions_meters": {
+    "length_m": 35.0,
+    "width_m": 7.5
+  },
+  "fps": 30.0,
+  "scenarios": {
+    "traffic_baseline.mp4": {
+      "condition": "baseline",
+      "ground_truth_kmh": 50.0,
+      "frames": 90
+    },
+    "traffic_high_speed.mp4": {
+      "condition": "high_speed",
+      "ground_truth_kmh": 90.0,
+      "frames": 90
+    },
+    "traffic_curved_turn.mp4": {
+      "condition": "curved_turn",
+      "ground_truth_kmh": 45.0,
+      "frames": 90
+    },
+    "traffic_low_light.mp4": {
+      "condition": "low_light",
+      "ground_truth_kmh": 50.0,
+      "frames": 90
+    },
+    "traffic_multi_object.mp4": {
+      "condition": "multi_object",
+      "ground_truth_kmh": 55.0,
+      "frames": 90
+    }
+  }
+}

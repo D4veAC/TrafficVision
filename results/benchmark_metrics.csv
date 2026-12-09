@@ -1,0 +1,11 @@
+Scenario,Algorithm,Ground Truth (km/h),Estimated Speed (km/h),Speed Error (%),Mean FPS,Latency (ms),Tripwire Count,Status
+Baseline (50 km/h),Sparse Lucas-Kanade,50.0,61.7,23.3,183.7,5.4,1,PASS
+Baseline (50 km/h),Dense Farneback,50.0,61.7,23.3,8.9,112.5,1,PASS
+E1: High Speed (90 km/h),Sparse Lucas-Kanade,90.0,81.9,9.0,191.1,5.2,1,PASS
+E1: High Speed (90 km/h),Dense Farneback,90.0,81.9,9.0,7.9,125.8,1,PASS
+E2: Curved Lane Turn,Sparse Lucas-Kanade,45.0,60.4,34.1,197.4,5.1,1,PASS
+E2: Curved Lane Turn,Dense Farneback,45.0,60.4,34.1,7.5,133.7,1,PASS
+E3: Night / Low Light,Sparse Lucas-Kanade,50.0,61.4,22.8,196.3,5.1,1,PASS
+E3: Night / Low Light,Dense Farneback,50.0,61.4,22.8,6.7,148.5,1,PASS
+E4: Multi-Vehicle Crossing,Sparse Lucas-Kanade,55.0,60.8,10.5,175.6,5.7,1,PASS
+E4: Multi-Vehicle Crossing,Dense Farneback,55.0,60.8,10.5,7.6,132.2,1,PASS
